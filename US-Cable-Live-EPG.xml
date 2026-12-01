@@ -232420,380 +232420,6 @@
 		</video>
 		<previously-shown start="20260919000000" />
 	</programme>
-	<programme start="20261129180000 +0000" stop="20261129212500 +0000" channel="Fox.us@KDFW">
-		<title lang="en">NFL Football: New York Giants at Indianapolis Colts</title>
-		<sub-title lang="en">🏈 [NFL] New York Giants at Indianapolis 🏈 [NFL] Colts</sub-title>
-		<desc lang="en">The 🏈 [NFL] Colts host the 🏈 [NFL] Giants in NFL regular-season play at Lucas Oil Stadium. New York arrives at 6-3-1 and winners of three of its last four, while Indianapolis sits at 3-8 after losing five of its last six.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
-		<category lang="en">Series</category>
-		<length units="minutes">205</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039Q6BH.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5846</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261129212500 +0000" stop="20261130003000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">NFL Football: Seattle Seahawks at San Francisco 49ers</title>
-		<sub-title lang="en">Seattle 🏈 [NFL] Seahawks at San Francisco 🏈 [NFL] 49ers</sub-title>
-		<desc lang="en">The 🏈 [NFL] 49ers host the 🏈 [NFL] Seahawks in NFL regular-season play at Levi's Stadium. First in the NFC at 9-1, San Francisco welcomes a Seattle side sitting 6-4 in a rematch of their Oct. 11 meeting, which the 🏈 [NFL] 49ers won, 32-29.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
-		<category lang="en">Series</category>
-		<length units="minutes">185</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039LN55.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5854</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">The OT [NEW]</title>
-		<desc lang="en">Hosts Curt Menefee and Terry Bradshaw alongside analysts Howie Long, Rob Gronkowski and Michael Strahan discuss what has occurred during today's slate of games.</desc>
-		<date>20261130</date>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p301704_b_v13_ab.jpg?w=360" />
-		<episode-num system="dd_progid">EP00779557.0004</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130010000 +0000" stop="20261130013100 +0000" channel="Fox.us@KDFW">
-		<title lang="en">The Simpsons [NEW]</title>
-		<sub-title lang="en">Jersey Score</sub-title>
-		<desc lang="en">When Chief Wiggum learns his son Ralph is a martial arts prodigy, he scrambles to find money to pay for lessons; Bart helps with a scheme to sell stolen sports merchandise.</desc>
-		<date>20261130</date>
-		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p34638636_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S38E09</episode-num>
-		<episode-num system="dd_progid">EP00018693.0872</episode-num>
-		<episode-num system="xmltv_ns">37.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130013100 +0000" stop="20261130020200 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Animal Control [NEW]</title>
-		<sub-title lang="en">Baby Goats and Cat Naps</sub-title>
-		<desc lang="en">Frank struggles to fire the precinct's laziest officer, Carl; Victoria crashes at Emily and Shred's apartment with her pig.</desc>
-		<date>20261130</date>
-		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p23199865_b_v13_aj.jpg?w=360" />
-		<episode-num system="common">S05E09</episode-num>
-		<episode-num system="dd_progid">EP04499941.0056</episode-num>
-		<episode-num system="xmltv_ns">4.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130020200 +0000" stop="20261130023100 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Universal Basic Guys [NEW]</title>
-		<sub-title lang="en">Pecking Order</sub-title>
-		<desc lang="en">Hank helps David make hummus; Mark raises chickens with a new sidekick.</desc>
-		<date>20261130</date>
-		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p27386872_b_v13_ah.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP05136114.0044</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130023100 +0000" stop="20261130030000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Grimsburg [NEW]</title>
-		<sub-title lang="en">Tech Sematary</sub-title>
-		<desc lang="en">Flute joins a dating app with help from his old haunted cell phone.</desc>
-		<date>20261130</date>
-		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p22196707_b_v13_ae.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP04309810.0036</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Fox 4 News at 9 [NEW]</title>
-		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p692276_b_v13_ad.jpg?w=360" />
-		<episode-num system="dd_progid">SH00451936.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Free 4 All</title>
-		<desc lang="en">Expanded sports wrap-up and special features.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p15868850_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH03037871.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">The Afterthought</title>
-		<desc lang="en">Dallas Cowboys, Dallas Mavericks, Texas Rangers and Dallas Stars' news and more from Mike Doocy and Sam Gannon.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456871_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590969.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Last Call</title>
-		<desc lang="en">Through panels, debates, and newsmakers, "Last Call" delivers fresh takes on the biggest business topics of the day, and shines a light on some of the other important stories that viewers may have missed.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p24050370_b_v10_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH04648485.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Who Cares?</title>
-		<desc lang="en">Jeff Kolb and Ethan Herrera talk about what really matters in sports and life.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456863_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590968.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130060000 +0000" stop="20261130063000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">The Mom Game</title>
-		<desc lang="en">Conversations, guests, sports analysis and more; hosted by Emily Jones and Julie Dobbs.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456853_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590967.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130063000 +0000" stop="20261130070000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">DZTV</title>
-		<desc lang="en">Dan McDowell, Jake Kemp and Blake Jones of the popular podcast "The Dumb Zone" discuss sports, pop culture and whatever the world throws at them. Does it belong in the comedy category? Watch and see!</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p28403730_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH05312003.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Extra [NEW]</title>
-		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S33E78</episode-num>
-		<episode-num system="dd_progid">EP05989795.0396</episode-num>
-		<episode-num system="xmltv_ns">32.77.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Paid Programming</title>
-		<desc lang="en">Paid programming.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
-		<episode-num system="dd_progid">SH00000001.0000</episode-num>
-		<previously-shown />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Bathroom Makeover</title>
-		<desc lang="en">Transform your bath affordably in just one day!</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p30220270_b_v10_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05795503.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Sisters' Pepper Spray Fight!</sub-title>
-		<desc lang="en">A woman is accused of rubbing pepper spray in her twin's face and threatening her with a butcher knife.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277376_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E83</episode-num>
-		<episode-num system="dd_progid">EP00188710.5280</episode-num>
-		<episode-num system="xmltv_ns">18.82.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<previously-shown />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Kitten Custody Dispute!; Queen Esther Window Buster?!</sub-title>
-		<desc lang="en">A couple finds and cares for a cat, then sues the owner for veterinary costs; a teen sues her brother's ex for breaking out the windows of her cars.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277372_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E84</episode-num>
-		<episode-num system="dd_progid">EP00188710.5277</episode-num>
-		<episode-num system="xmltv_ns">18.83.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<previously-shown />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 4:00AM [NEW]</title>
-		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11535681_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH02132854.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 4:30AM [NEW]</title>
-		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p8078912_b_v10_ad.jpg?w=360" />
-		<episode-num system="dd_progid">SH01253436.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 5AM [NEW]</title>
-		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p706494_b_v13_ae.jpg?w=360" />
-		<episode-num system="dd_progid">SH00912848.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 6:00AM [NEW]</title>
-		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p706495_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH00196690.0000</episode-num>
-		<new />
-	</programme>
-	<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 7AM [NEW]</title>
-		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">120</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p706499_b_v13_ad.jpg?w=360" />
-		<episode-num system="dd_progid">SH00912850.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Good Day at 9AM [NEW]</title>
-		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p9715191_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH01682092.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">The Ten</title>
-		<desc lang="en">Hanna Battah and Steve Noviello host an unpredictable hour focusing on everything good going on in North Texas.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p28311167_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH05293081.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Live with Kelly and Mark [NEW]</title>
-		<sub-title lang="en">Gift Bargains Week</sub-title>
-		<desc lang="en">Michelle Yeoh; gift bargains with Monica Mangin; Liza Koshy.</desc>
-		<date>20261130</date>
-		<category lang="en">Talk</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p24324378_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S05E59</episode-num>
-		<episode-num system="dd_progid">EP04681361.0946</episode-num>
-		<episode-num system="xmltv_ns">4.58.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Fox 4 News at Noon [NEW]</title>
-		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p692253_b_v13_ad.jpg?w=360" />
-		<episode-num system="dd_progid">SH00329586.0000</episode-num>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Fox.us@KDFW">
-		<title lang="en">Dallas News Live</title>
-		<desc lang="en">Non-stop news from Dallas-Fort Worth and around the country from the FOX 4 team.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p34203096_b_v13_ab.jpg?w=360" />
-		<episode-num system="dd_progid">SH06630923.0000</episode-num>
-		<previously-shown />
-	</programme>
 	<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">The Jennifer Hudson Show [NEW]</title>
 		<desc lang="en">Jennifer welcomes Grammy-winning artist Alanis Morissette (holiday album "Good Weather for Immaculate Conception"); KISS member Paul Stanley (documentary "KISS: End of the Road").</desc>
@@ -232939,7 +232565,7 @@
 	<programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233082,7 +232708,7 @@
 	<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233094,7 +232720,7 @@
 	<programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233106,7 +232732,7 @@
 	<programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233118,7 +232744,7 @@
 	<programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233129,7 +232755,7 @@
 	<programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -233141,7 +232767,7 @@
 	<programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233334,7 +232960,7 @@
 	<programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">90</length>
@@ -233456,7 +233082,7 @@
 	<programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233468,7 +233094,7 @@
 	<programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233480,7 +233106,7 @@
 	<programme start="20261202110000 +0000" stop="20261202120000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233492,7 +233118,7 @@
 	<programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233503,7 +233129,7 @@
 	<programme start="20261202130000 +0000" stop="20261202150000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -233515,7 +233141,7 @@
 	<programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233574,124 +233200,152 @@
 		<episode-num system="dd_progid">SH06630923.0000</episode-num>
 		<previously-shown />
 	</programme>
-	<channel id="Fox.us@WAGATV"><display-name>FOX 5 Atlanta</display-name></channel><channel id="Fox.us@KCPQ"><display-name>FOX 13 Seattle</display-name></channel><programme start="20261129180000 +0000" stop="20261129212500 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">NFL Football: New York Giants at Indianapolis Colts</title>
-		<sub-title lang="en">🏈 [NFL] New York Giants at Indianapolis 🏈 [NFL] Colts</sub-title>
-		<desc lang="en">The 🏈 [NFL] Colts host the 🏈 [NFL] Giants in NFL regular-season play at Lucas Oil Stadium. New York arrives at 6-3-1 and winners of three of its last four, while Indianapolis sits at 3-8 after losing five of its last six.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
+	<programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">The Jennifer Hudson Show [NEW]</title>
+		<desc lang="en">Olympic gold medalist Tara Lipinski and Jennifer chat about her new series, "Big Bargain Holiday Showdown"; Tony Award nominee LaTanya Richardson Jackson chats with Jennifer about starring in the play "Purpose."</desc>
+		<date>20261202</date>
+		<category lang="en">Talk</category>
 		<category lang="en">Series</category>
-		<length units="minutes">205</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039Q6BH.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5846</episode-num>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p21805903_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S05E56</episode-num>
+		<episode-num system="dd_progid">EP04231920.0734</episode-num>
+		<episode-num system="xmltv_ns">4.55.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261129212500 +0000" stop="20261130003000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">NFL Football: Seattle Seahawks at San Francisco 49ers</title>
-		<sub-title lang="en">Seattle 🏈 [NFL] Seahawks at San Francisco 🏈 [NFL] 49ers</sub-title>
-		<desc lang="en">The 🏈 [NFL] 49ers host the 🏈 [NFL] Seahawks in NFL regular-season play at Levi's Stadium. First in the NFC at 9-1, San Francisco welcomes a Seattle side sitting 6-4 in a rematch of their Oct. 11 meeting, which the 🏈 [NFL] 49ers won, 32-29.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
-		<category lang="en">Series</category>
-		<length units="minutes">185</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039LN55.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5854</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">The OT [NEW]</title>
-		<desc lang="en">Hosts Curt Menefee and Terry Bradshaw alongside analysts Howie Long, Rob Gronkowski and Michael Strahan discuss what has occurred during today's slate of games.</desc>
-		<date>20261130</date>
+	<programme start="20261202210000 +0000" stop="20261202213000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Bike Bang-Up; Assault and Rent</sub-title>
+		<desc lang="en">A neighbor accuses a 12-year-old of damaging a truck; a man tries to get payback from his ex-boyfriend, who accuses him of assault.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p301704_b_v13_ab.jpg?w=360" />
-		<episode-num system="dd_progid">EP00779557.0004</episode-num>
+		<icon src="https://zpmc.tmsimg.com/assets/p9599497_e_v9_aa.jpg?w=360" />
+		<episode-num system="common">S17E87</episode-num>
+		<episode-num system="dd_progid">EP00188710.4761</episode-num>
+		<episode-num system="xmltv_ns">16.86.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
-		<new />
+		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130010000 +0000" stop="20261130013100 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">The Simpsons [NEW]</title>
-		<sub-title lang="en">Jersey Score</sub-title>
-		<desc lang="en">When Chief Wiggum learns his son Ralph is a martial arts prodigy, he scrambles to find money to pay for lessons; Bart helps with a scheme to sell stolen sports merchandise.</desc>
-		<date>20261130</date>
+	<programme start="20261202213000 +0000" stop="20261202220000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Shady Law Enforcement?; Dating Under the Influence</sub-title>
+		<desc lang="en">A couple sue a man they accuse of theft; a man arrested for drunken driving blames his ex for not giving him a ride.</desc>
 		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p34638636_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S38E09</episode-num>
-		<episode-num system="dd_progid">EP00018693.0872</episode-num>
-		<episode-num system="xmltv_ns">37.8.</episode-num>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184382_b_v13_ak.jpg?w=360" />
+		<episode-num system="common">S17E07</episode-num>
+		<episode-num system="dd_progid">EP00188710.4678</episode-num>
+		<episode-num system="xmltv_ns">16.6.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
-		<new />
+		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130013100 +0000" stop="20261130020200 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Animal Control [NEW]</title>
-		<sub-title lang="en">Baby Goats and Cat Naps</sub-title>
-		<desc lang="en">Frank struggles to fire the precinct's laziest officer, Carl; Victoria crashes at Emily and Shred's apartment with her pig.</desc>
+	<programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">FOX 4 News at 4 [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p23199865_b_v13_aj.jpg?w=360" />
-		<episode-num system="common">S05E09</episode-num>
-		<episode-num system="dd_progid">EP04499941.0056</episode-num>
-		<episode-num system="xmltv_ns">4.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p11572322_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH02141149.0000</episode-num>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130020200 +0000" stop="20261130023100 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Universal Basic Guys [NEW]</title>
-		<sub-title lang="en">Pecking Order</sub-title>
-		<desc lang="en">Hank helps David make hummus; Mark raises chickens with a new sidekick.</desc>
+	<programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 5 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p27386872_b_v13_ah.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP05136114.0044</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692255_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00642409.0000</episode-num>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130023100 +0000" stop="20261130030000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Grimsburg [NEW]</title>
-		<sub-title lang="en">Tech Sematary</sub-title>
-		<desc lang="en">Flute joins a dating app with help from his old haunted cell phone.</desc>
+	<programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 5:30 [NEW]</title>
+		<desc lang="en">The only 5:30 Local News and Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p22196707_b_v13_ae.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP04309810.0036</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692260_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00401147.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203000000 +0000" stop="20261203003000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 6 [NEW]</title>
+		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692266_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784865.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203003000 +0000" stop="20261203010000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 6:30PM [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18959595_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03648895.0000</episode-num>
+		<new />
+	</programme>
+	<programme start="20261203010000 +0000" stop="20261203020200 +0000" channel="Fox.us@KDFW">
+		<title lang="en">The Floor [NEW]</title>
+		<sub-title lang="en">Semi Final Face Off</sub-title>
+		<desc lang="en">Each remaining champion has a shot at the semifinals, but their ticket forward depends on their Mortal Kombat and Street Fighter knowledge.</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">62</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p25652191_b_v13_ao.jpg?w=360" />
+		<episode-num system="common">S06E10</episode-num>
+		<episode-num system="dd_progid">EP04869730.0079</episode-num>
+		<episode-num system="xmltv_ns">5.9.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203020200 +0000" stop="20261203030000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">99 to Beat [NEW]</title>
+		<sub-title lang="en">100 Began, 12 Remain -- The Semi Final</sub-title>
+		<desc lang="en">The remaining contestants compete in five games, "Stick It to Me," "Full House," "🏌️ [Golf] Golf Tee-Ter," "Dunking Digits" and "Down the Drain."</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">58</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p30713987_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S02E09</episode-num>
+		<episode-num system="dd_progid">EP05925586.0020</episode-num>
+		<episode-num system="xmltv_ns">1.8.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203030000 +0000" stop="20261203040000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233700,83 +233354,99 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Free 4 All</title>
-		<desc lang="en">Expanded sports wrap-up and special features.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p15868850_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH03037871.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">The Afterthought</title>
-		<desc lang="en">Dallas Cowboys, Dallas Mavericks, Texas Rangers and Dallas Stars' news and more from Mike Doocy and Sam Gannon.</desc>
+	<programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 10 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456871_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590969.0000</episode-num>
-		<previously-shown />
+		<icon src="https://zpmc.tmsimg.com/assets/p692248_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784866.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Fox 4 News at 10:30 [NEW]</title>
+		<desc lang="en">Local News, Weather and Expanded Sports coverage.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18137173_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03475352.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Last Call</title>
-		<desc lang="en">Through panels, debates, and newsmakers, "Last Call" delivers fresh takes on the biggest business topics of the day, and shines a light on some of the other important stories that viewers may have missed.</desc>
+		<desc lang="en">Panelists break down the topics that have viewers talking.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p27072718_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH05080164.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Ladies on Late Night</title>
+		<desc lang="en">A group of women reunite to bring hot topics, late-night laughs and more.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p32146582_b_v13_aa.jpg?w=360" />
+		<episode-num system="dd_progid">SH06252998.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">TMZ [NEW]</title>
+		<desc lang="en">TMZ TV tracks down today's hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.</desc>
+		<date>20261203</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p24050370_b_v10_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH04648485.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Who Cares?</title>
-		<desc lang="en">Jeff Kolb and Ethan Herrera talk about what really matters in sports and life.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456863_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590968.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130060000 +0000" stop="20261130063000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">The Mom Game</title>
-		<desc lang="en">Conversations, guests, sports analysis and more; hosted by Emily Jones and Julie Dobbs.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456853_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590967.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130063000 +0000" stop="20261130070000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">DZTV</title>
-		<desc lang="en">Dan McDowell, Jake Kemp and Blake Jones of the popular podcast "The Dumb Zone" discuss sports, pop culture and whatever the world throws at them. Does it belong in the comedy category? Watch and see!</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p28403730_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH05312003.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Extra [NEW]</title>
-		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S33E78</episode-num>
-		<episode-num system="dd_progid">EP05989795.0396</episode-num>
-		<episode-num system="xmltv_ns">32.77.</episode-num>
+		<icon src="https://zpmc.tmsimg.com/assets/p33903477_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S20E75</episode-num>
+		<episode-num system="dd_progid">EP00952828.6030</episode-num>
+		<episode-num system="xmltv_ns">19.74.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Extra [NEW]</title>
+		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
+		<date>20261203</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
+		<episode-num system="common">S33E81</episode-num>
+		<episode-num system="dd_progid">EP05989795.0399</episode-num>
+		<episode-num system="xmltv_ns">32.80.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Chicago P.D.</title>
+		<sub-title lang="en">Burnside</sub-title>
+		<desc lang="en">As the team works to solve a deadly shooting in Burnside, Atwater realizes he has a very personal connection to the case.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p20777672_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S09E05</episode-num>
+		<episode-num system="dd_progid">EP01738703.0179</episode-num>
+		<episode-num system="xmltv_ns">8.4.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Paid Programming</title>
 		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
@@ -233786,51 +233456,40 @@
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Bathroom Makeover</title>
-		<desc lang="en">Transform your bath affordably in just one day!</desc>
+	<programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p30220270_b_v10_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05795503.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Sisters' Pepper Spray Fight!</sub-title>
-		<desc lang="en">A woman is accused of rubbing pepper spray in her twin's face and threatening her with a butcher knife.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277376_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E83</episode-num>
-		<episode-num system="dd_progid">EP00188710.5280</episode-num>
-		<episode-num system="xmltv_ns">18.82.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="Fox.us@WAGATV">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Kitten Custody Dispute!; Queen Esther Window Buster?!</sub-title>
-		<desc lang="en">A couple finds and cares for a cat, then sues the owner for veterinary costs; a teen sues her brother's ex for breaking out the windows of her cars.</desc>
+	<programme start="20261203090000 +0000" stop="20261203093000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277372_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E84</episode-num>
-		<episode-num system="dd_progid">EP00188710.5277</episode-num>
-		<episode-num system="xmltv_ns">18.83.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203093000 +0000" stop="20261203100000 +0000" channel="Fox.us@KDFW">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233839,10 +233498,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -233851,10 +233510,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233863,10 +233522,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233874,10 +233533,10 @@
 		<episode-num system="dd_progid">SH00196690.0000</episode-num>
 		<new />
 	</programme>
-	<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203130000 +0000" stop="20261203150000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -233886,10 +233545,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -233898,7 +233557,7 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">The Ten</title>
 		<desc lang="en">Hanna Battah and Steve Noviello host an unpredictable hour focusing on everything good going on in North Texas.</desc>
 		<category lang="en">News</category>
@@ -233908,25 +233567,25 @@
 		<episode-num system="dd_progid">SH05293081.0000</episode-num>
 		<previously-shown />
 	</programme>
-	<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203170000 +0000" stop="20261203180000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Live with Kelly and Mark [NEW]</title>
 		<sub-title lang="en">Gift Bargains Week</sub-title>
-		<desc lang="en">Michelle Yeoh; gift bargains with Monica Mangin; Liza Koshy.</desc>
-		<date>20261130</date>
+		<desc lang="en">Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform's "That Thrifting Show").</desc>
+		<date>20261203</date>
 		<category lang="en">Talk</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
 		<icon src="https://zpmc.tmsimg.com/assets/p24324378_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S05E59</episode-num>
-		<episode-num system="dd_progid">EP04681361.0946</episode-num>
-		<episode-num system="xmltv_ns">4.58.</episode-num>
+		<episode-num system="common">S05E62</episode-num>
+		<episode-num system="dd_progid">EP04681361.0949</episode-num>
+		<episode-num system="xmltv_ns">4.61.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203180000 +0000" stop="20261203190000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Fox 4 News at Noon [NEW]</title>
 		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
@@ -233938,7 +233597,7 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Fox.us@WAGATV">
+	<programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="Fox.us@KDFW">
 		<title lang="en">Dallas News Live</title>
 		<desc lang="en">Non-stop news from Dallas-Fort Worth and around the country from the FOX 4 team.</desc>
 		<category lang="en">News</category>
@@ -233948,7 +233607,7 @@
 		<episode-num system="dd_progid">SH06630923.0000</episode-num>
 		<previously-shown />
 	</programme>
-	<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Fox.us@WAGATV">
+	<channel id="Fox.us@WAGATV"><display-name>FOX 5 Atlanta</display-name></channel><channel id="Fox.us@KCPQ"><display-name>FOX 13 Seattle</display-name></channel><programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">The Jennifer Hudson Show [NEW]</title>
 		<desc lang="en">Jennifer welcomes Grammy-winning artist Alanis Morissette (holiday album "Good Weather for Immaculate Conception"); KISS member Paul Stanley (documentary "KISS: End of the Road").</desc>
 		<date>20261130</date>
@@ -234093,7 +233752,7 @@
 	<programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234236,7 +233895,7 @@
 	<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -234248,7 +233907,7 @@
 	<programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -234260,7 +233919,7 @@
 	<programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234272,7 +233931,7 @@
 	<programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234283,7 +233942,7 @@
 	<programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -234295,7 +233954,7 @@
 	<programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234488,7 +234147,7 @@
 	<programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">90</length>
@@ -234610,7 +234269,7 @@
 	<programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -234622,7 +234281,7 @@
 	<programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -234634,7 +234293,7 @@
 	<programme start="20261202110000 +0000" stop="20261202120000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234646,7 +234305,7 @@
 	<programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234657,7 +234316,7 @@
 	<programme start="20261202130000 +0000" stop="20261202150000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -234669,7 +234328,7 @@
 	<programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234728,124 +234387,152 @@
 		<episode-num system="dd_progid">SH06630923.0000</episode-num>
 		<previously-shown />
 	</programme>
-	<programme start="20261129180000 +0000" stop="20261129212500 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">NFL Football: New York Giants at Indianapolis Colts</title>
-		<sub-title lang="en">🏈 [NFL] New York Giants at Indianapolis 🏈 [NFL] Colts</sub-title>
-		<desc lang="en">The 🏈 [NFL] Colts host the 🏈 [NFL] Giants in NFL regular-season play at Lucas Oil Stadium. New York arrives at 6-3-1 and winners of three of its last four, while Indianapolis sits at 3-8 after losing five of its last six.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
+	<programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">The Jennifer Hudson Show [NEW]</title>
+		<desc lang="en">Olympic gold medalist Tara Lipinski and Jennifer chat about her new series, "Big Bargain Holiday Showdown"; Tony Award nominee LaTanya Richardson Jackson chats with Jennifer about starring in the play "Purpose."</desc>
+		<date>20261202</date>
+		<category lang="en">Talk</category>
 		<category lang="en">Series</category>
-		<length units="minutes">205</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039Q6BH.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5846</episode-num>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p21805903_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S05E56</episode-num>
+		<episode-num system="dd_progid">EP04231920.0734</episode-num>
+		<episode-num system="xmltv_ns">4.55.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261129212500 +0000" stop="20261130003000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">NFL Football: Seattle Seahawks at San Francisco 49ers</title>
-		<sub-title lang="en">Seattle 🏈 [NFL] Seahawks at San Francisco 🏈 [NFL] 49ers</sub-title>
-		<desc lang="en">The 🏈 [NFL] 49ers host the 🏈 [NFL] Seahawks in NFL regular-season play at Levi's Stadium. First in the NFC at 9-1, San Francisco welcomes a Seattle side sitting 6-4 in a rematch of their Oct. 11 meeting, which the 🏈 [NFL] 49ers won, 32-29.</desc>
-		<date>20261129</date>
-		<category lang="en">Sports</category>
-		<category lang="en">Series</category>
-		<length units="minutes">185</length>
-		<icon src="https://zpmc.tmsimg.com/assets/GNLZZGG0039LN55.jpg?w=360" />
-		<episode-num system="dd_progid">EP00003128.5854</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
-		<new />
-		<subtitles type="teletext" />
-	</programme>
-	<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">The OT [NEW]</title>
-		<desc lang="en">Hosts Curt Menefee and Terry Bradshaw alongside analysts Howie Long, Rob Gronkowski and Michael Strahan discuss what has occurred during today's slate of games.</desc>
-		<date>20261130</date>
+	<programme start="20261202210000 +0000" stop="20261202213000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Bike Bang-Up; Assault and Rent</sub-title>
+		<desc lang="en">A neighbor accuses a 12-year-old of damaging a truck; a man tries to get payback from his ex-boyfriend, who accuses him of assault.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p301704_b_v13_ab.jpg?w=360" />
-		<episode-num system="dd_progid">EP00779557.0004</episode-num>
+		<icon src="https://zpmc.tmsimg.com/assets/p9599497_e_v9_aa.jpg?w=360" />
+		<episode-num system="common">S17E87</episode-num>
+		<episode-num system="dd_progid">EP00188710.4761</episode-num>
+		<episode-num system="xmltv_ns">16.86.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
-		<new />
+		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130010000 +0000" stop="20261130013100 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">The Simpsons [NEW]</title>
-		<sub-title lang="en">Jersey Score</sub-title>
-		<desc lang="en">When Chief Wiggum learns his son Ralph is a martial arts prodigy, he scrambles to find money to pay for lessons; Bart helps with a scheme to sell stolen sports merchandise.</desc>
-		<date>20261130</date>
+	<programme start="20261202213000 +0000" stop="20261202220000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Shady Law Enforcement?; Dating Under the Influence</sub-title>
+		<desc lang="en">A couple sue a man they accuse of theft; a man arrested for drunken driving blames his ex for not giving him a ride.</desc>
 		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p34638636_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S38E09</episode-num>
-		<episode-num system="dd_progid">EP00018693.0872</episode-num>
-		<episode-num system="xmltv_ns">37.8.</episode-num>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184382_b_v13_ak.jpg?w=360" />
+		<episode-num system="common">S17E07</episode-num>
+		<episode-num system="dd_progid">EP00188710.4678</episode-num>
+		<episode-num system="xmltv_ns">16.6.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
-		<new />
+		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130013100 +0000" stop="20261130020200 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Animal Control [NEW]</title>
-		<sub-title lang="en">Baby Goats and Cat Naps</sub-title>
-		<desc lang="en">Frank struggles to fire the precinct's laziest officer, Carl; Victoria crashes at Emily and Shred's apartment with her pig.</desc>
+	<programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">FOX 4 News at 4 [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">31</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p23199865_b_v13_aj.jpg?w=360" />
-		<episode-num system="common">S05E09</episode-num>
-		<episode-num system="dd_progid">EP04499941.0056</episode-num>
-		<episode-num system="xmltv_ns">4.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p11572322_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH02141149.0000</episode-num>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130020200 +0000" stop="20261130023100 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Universal Basic Guys [NEW]</title>
-		<sub-title lang="en">Pecking Order</sub-title>
-		<desc lang="en">Hank helps David make hummus; Mark raises chickens with a new sidekick.</desc>
+	<programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 5 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p27386872_b_v13_ah.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP05136114.0044</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692255_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00642409.0000</episode-num>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130023100 +0000" stop="20261130030000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Grimsburg [NEW]</title>
-		<sub-title lang="en">Tech Sematary</sub-title>
-		<desc lang="en">Flute joins a dating app with help from his old haunted cell phone.</desc>
+	<programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 5:30 [NEW]</title>
+		<desc lang="en">The only 5:30 Local News and Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
+		<category lang="en">News</category>
 		<category lang="en">Series</category>
-		<length units="minutes">29</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p22196707_b_v13_ae.jpg?w=360" />
-		<episode-num system="common">S03E09</episode-num>
-		<episode-num system="dd_progid">EP04309810.0036</episode-num>
-		<episode-num system="xmltv_ns">2.8.</episode-num>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692260_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00401147.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203000000 +0000" stop="20261203003000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 6 [NEW]</title>
+		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692266_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784865.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203003000 +0000" stop="20261203010000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 6:30PM [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18959595_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03648895.0000</episode-num>
+		<new />
+	</programme>
+	<programme start="20261203010000 +0000" stop="20261203020200 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">The Floor [NEW]</title>
+		<sub-title lang="en">Semi Final Face Off</sub-title>
+		<desc lang="en">Each remaining champion has a shot at the semifinals, but their ticket forward depends on their Mortal Kombat and Street Fighter knowledge.</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">62</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p25652191_b_v13_ao.jpg?w=360" />
+		<episode-num system="common">S06E10</episode-num>
+		<episode-num system="dd_progid">EP04869730.0079</episode-num>
+		<episode-num system="xmltv_ns">5.9.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203020200 +0000" stop="20261203030000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">99 to Beat [NEW]</title>
+		<sub-title lang="en">100 Began, 12 Remain -- The Semi Final</sub-title>
+		<desc lang="en">The remaining contestants compete in five games, "Stick It to Me," "Full House," "🏌️ [Golf] Golf Tee-Ter," "Dunking Digits" and "Down the Drain."</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">58</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p30713987_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S02E09</episode-num>
+		<episode-num system="dd_progid">EP05925586.0020</episode-num>
+		<episode-num system="xmltv_ns">1.8.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203030000 +0000" stop="20261203040000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -234854,83 +234541,99 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Free 4 All</title>
-		<desc lang="en">Expanded sports wrap-up and special features.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p15868850_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH03037871.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">The Afterthought</title>
-		<desc lang="en">Dallas Cowboys, Dallas Mavericks, Texas Rangers and Dallas Stars' news and more from Mike Doocy and Sam Gannon.</desc>
+	<programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 10 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456871_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590969.0000</episode-num>
-		<previously-shown />
+		<icon src="https://zpmc.tmsimg.com/assets/p692248_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784866.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Fox 4 News at 10:30 [NEW]</title>
+		<desc lang="en">Local News, Weather and Expanded Sports coverage.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18137173_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03475352.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Last Call</title>
-		<desc lang="en">Through panels, debates, and newsmakers, "Last Call" delivers fresh takes on the biggest business topics of the day, and shines a light on some of the other important stories that viewers may have missed.</desc>
+		<desc lang="en">Panelists break down the topics that have viewers talking.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p27072718_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH05080164.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Ladies on Late Night</title>
+		<desc lang="en">A group of women reunite to bring hot topics, late-night laughs and more.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p32146582_b_v13_aa.jpg?w=360" />
+		<episode-num system="dd_progid">SH06252998.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">TMZ [NEW]</title>
+		<desc lang="en">TMZ TV tracks down today's hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.</desc>
+		<date>20261203</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p24050370_b_v10_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH04648485.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Who Cares?</title>
-		<desc lang="en">Jeff Kolb and Ethan Herrera talk about what really matters in sports and life.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456863_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590968.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130060000 +0000" stop="20261130063000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">The Mom Game</title>
-		<desc lang="en">Conversations, guests, sports analysis and more; hosted by Emily Jones and Julie Dobbs.</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p29456853_b_v13_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05590967.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130063000 +0000" stop="20261130070000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">DZTV</title>
-		<desc lang="en">Dan McDowell, Jake Kemp and Blake Jones of the popular podcast "The Dumb Zone" discuss sports, pop culture and whatever the world throws at them. Does it belong in the comedy category? Watch and see!</desc>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p28403730_b_v13_ac.jpg?w=360" />
-		<episode-num system="dd_progid">SH05312003.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Extra [NEW]</title>
-		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
-		<date>20261130</date>
-		<category lang="en">News</category>
-		<category lang="en">Series</category>
-		<length units="minutes">60</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S33E78</episode-num>
-		<episode-num system="dd_progid">EP05989795.0396</episode-num>
-		<episode-num system="xmltv_ns">32.77.</episode-num>
+		<icon src="https://zpmc.tmsimg.com/assets/p33903477_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S20E75</episode-num>
+		<episode-num system="dd_progid">EP00952828.6030</episode-num>
+		<episode-num system="xmltv_ns">19.74.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Extra [NEW]</title>
+		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
+		<date>20261203</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
+		<episode-num system="common">S33E81</episode-num>
+		<episode-num system="dd_progid">EP05989795.0399</episode-num>
+		<episode-num system="xmltv_ns">32.80.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Chicago P.D.</title>
+		<sub-title lang="en">Burnside</sub-title>
+		<desc lang="en">As the team works to solve a deadly shooting in Burnside, Atwater realizes he has a very personal connection to the case.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p20777672_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S09E05</episode-num>
+		<episode-num system="dd_progid">EP01738703.0179</episode-num>
+		<episode-num system="xmltv_ns">8.4.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Paid Programming</title>
 		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
@@ -234940,51 +234643,40 @@
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Bathroom Makeover</title>
-		<desc lang="en">Transform your bath affordably in just one day!</desc>
+	<programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p30220270_b_v10_aa.jpg?w=360" />
-		<episode-num system="dd_progid">SH05795503.0000</episode-num>
-		<previously-shown />
-	</programme>
-	<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Sisters' Pepper Spray Fight!</sub-title>
-		<desc lang="en">A woman is accused of rubbing pepper spray in her twin's face and threatening her with a butcher knife.</desc>
-		<category lang="en">Series</category>
-		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277376_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E83</episode-num>
-		<episode-num system="dd_progid">EP00188710.5280</episode-num>
-		<episode-num system="xmltv_ns">18.82.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="Fox.us@KCPQ">
-		<title lang="en">Judge Judy</title>
-		<sub-title lang="en">Kitten Custody Dispute!; Queen Esther Window Buster?!</sub-title>
-		<desc lang="en">A couple finds and cares for a cat, then sues the owner for veterinary costs; a teen sues her brother's ex for breaking out the windows of her cars.</desc>
+	<programme start="20261203090000 +0000" stop="20261203093000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
-		<icon src="https://zpmc.tmsimg.com/assets/p11277372_e_v9_aa.jpg?w=360" />
-		<episode-num system="common">S19E84</episode-num>
-		<episode-num system="dd_progid">EP00188710.5277</episode-num>
-		<episode-num system="xmltv_ns">18.83.</episode-num>
-		<audio>
-			<stereo>stereo</stereo>
-		</audio>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
 		<previously-shown />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203093000 +0000" stop="20261203100000 +0000" channel="Fox.us@WAGATV">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -234993,10 +234685,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -235005,10 +234697,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235017,10 +234709,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235028,10 +234720,10 @@
 		<episode-num system="dd_progid">SH00196690.0000</episode-num>
 		<new />
 	</programme>
-	<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203130000 +0000" stop="20261203150000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -235040,10 +234732,10 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235052,7 +234744,7 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">The Ten</title>
 		<desc lang="en">Hanna Battah and Steve Noviello host an unpredictable hour focusing on everything good going on in North Texas.</desc>
 		<category lang="en">News</category>
@@ -235062,25 +234754,25 @@
 		<episode-num system="dd_progid">SH05293081.0000</episode-num>
 		<previously-shown />
 	</programme>
-	<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203170000 +0000" stop="20261203180000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Live with Kelly and Mark [NEW]</title>
 		<sub-title lang="en">Gift Bargains Week</sub-title>
-		<desc lang="en">Michelle Yeoh; gift bargains with Monica Mangin; Liza Koshy.</desc>
-		<date>20261130</date>
+		<desc lang="en">Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform's "That Thrifting Show").</desc>
+		<date>20261203</date>
 		<category lang="en">Talk</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
 		<icon src="https://zpmc.tmsimg.com/assets/p24324378_b_v13_ab.jpg?w=360" />
-		<episode-num system="common">S05E59</episode-num>
-		<episode-num system="dd_progid">EP04681361.0946</episode-num>
-		<episode-num system="xmltv_ns">4.58.</episode-num>
+		<episode-num system="common">S05E62</episode-num>
+		<episode-num system="dd_progid">EP04681361.0949</episode-num>
+		<episode-num system="xmltv_ns">4.61.</episode-num>
 		<audio>
 			<stereo>stereo</stereo>
 		</audio>
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203180000 +0000" stop="20261203190000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Fox 4 News at Noon [NEW]</title>
 		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
 		<date>20261130</date>
@@ -235092,7 +234784,7 @@
 		<new />
 		<subtitles type="teletext" />
 	</programme>
-	<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Fox.us@KCPQ">
+	<programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="Fox.us@WAGATV">
 		<title lang="en">Dallas News Live</title>
 		<desc lang="en">Non-stop news from Dallas-Fort Worth and around the country from the FOX 4 team.</desc>
 		<category lang="en">News</category>
@@ -235247,7 +234939,7 @@
 	<programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235390,7 +235082,7 @@
 	<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -235402,7 +235094,7 @@
 	<programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -235414,7 +235106,7 @@
 	<programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235426,7 +235118,7 @@
 	<programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235437,7 +235129,7 @@
 	<programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -235449,7 +235141,7 @@
 	<programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235642,7 +235334,7 @@
 	<programme start="20261202030000 +0000" stop="20261202043000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Fox 4 News at 9 [NEW]</title>
 		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">90</length>
@@ -235764,7 +235456,7 @@
 	<programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 4:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -235776,7 +235468,7 @@
 	<programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 4:30AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">30</length>
@@ -235788,7 +235480,7 @@
 	<programme start="20261202110000 +0000" stop="20261202120000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 5AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235800,7 +235492,7 @@
 	<programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 6:00AM [NEW]</title>
 		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235811,7 +235503,7 @@
 	<programme start="20261202130000 +0000" stop="20261202150000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 7AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">120</length>
@@ -235823,7 +235515,7 @@
 	<programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Good Day at 9AM [NEW]</title>
 		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
-		<date>20261130</date>
+		<date>20261201</date>
 		<category lang="en">News</category>
 		<category lang="en">Series</category>
 		<length units="minutes">60</length>
@@ -235873,6 +235565,413 @@
 		<subtitles type="teletext" />
 	</programme>
 	<programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Dallas News Live</title>
+		<desc lang="en">Non-stop news from Dallas-Fort Worth and around the country from the FOX 4 team.</desc>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p34203096_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH06630923.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">The Jennifer Hudson Show [NEW]</title>
+		<desc lang="en">Olympic gold medalist Tara Lipinski and Jennifer chat about her new series, "Big Bargain Holiday Showdown"; Tony Award nominee LaTanya Richardson Jackson chats with Jennifer about starring in the play "Purpose."</desc>
+		<date>20261202</date>
+		<category lang="en">Talk</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p21805903_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S05E56</episode-num>
+		<episode-num system="dd_progid">EP04231920.0734</episode-num>
+		<episode-num system="xmltv_ns">4.55.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261202210000 +0000" stop="20261202213000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Bike Bang-Up; Assault and Rent</sub-title>
+		<desc lang="en">A neighbor accuses a 12-year-old of damaging a truck; a man tries to get payback from his ex-boyfriend, who accuses him of assault.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p9599497_e_v9_aa.jpg?w=360" />
+		<episode-num system="common">S17E87</episode-num>
+		<episode-num system="dd_progid">EP00188710.4761</episode-num>
+		<episode-num system="xmltv_ns">16.86.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261202213000 +0000" stop="20261202220000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Judge Judy</title>
+		<sub-title lang="en">Shady Law Enforcement?; Dating Under the Influence</sub-title>
+		<desc lang="en">A couple sue a man they accuse of theft; a man arrested for drunken driving blames his ex for not giving him a ride.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184382_b_v13_ak.jpg?w=360" />
+		<episode-num system="common">S17E07</episode-num>
+		<episode-num system="dd_progid">EP00188710.4678</episode-num>
+		<episode-num system="xmltv_ns">16.6.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">FOX 4 News at 4 [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+		<date>20261130</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p11572322_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH02141149.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 5 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261130</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692255_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00642409.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 5:30 [NEW]</title>
+		<desc lang="en">The only 5:30 Local News and Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261130</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692260_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00401147.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203000000 +0000" stop="20261203003000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 6 [NEW]</title>
+		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692266_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784865.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203003000 +0000" stop="20261203010000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 6:30PM [NEW]</title>
+		<desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18959595_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03648895.0000</episode-num>
+		<new />
+	</programme>
+	<programme start="20261203010000 +0000" stop="20261203020200 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">The Floor [NEW]</title>
+		<sub-title lang="en">Semi Final Face Off</sub-title>
+		<desc lang="en">Each remaining champion has a shot at the semifinals, but their ticket forward depends on their Mortal Kombat and Street Fighter knowledge.</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">62</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p25652191_b_v13_ao.jpg?w=360" />
+		<episode-num system="common">S06E10</episode-num>
+		<episode-num system="dd_progid">EP04869730.0079</episode-num>
+		<episode-num system="xmltv_ns">5.9.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203020200 +0000" stop="20261203030000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">99 to Beat [NEW]</title>
+		<sub-title lang="en">100 Began, 12 Remain -- The Semi Final</sub-title>
+		<desc lang="en">The remaining contestants compete in five games, "Stick It to Me," "Full House," "🏌️ [Golf] Golf Tee-Ter," "Dunking Digits" and "Down the Drain."</desc>
+		<date>20261203</date>
+		<category lang="en">Series</category>
+		<length units="minutes">58</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p30713987_b_v13_ae.jpg?w=360" />
+		<episode-num system="common">S02E09</episode-num>
+		<episode-num system="dd_progid">EP05925586.0020</episode-num>
+		<episode-num system="xmltv_ns">1.8.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203030000 +0000" stop="20261203040000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 9 [NEW]</title>
+		<desc lang="en">Local News, Weather and Sports from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692276_b_v13_ad.jpg?w=360" />
+		<episode-num system="dd_progid">SH00451936.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 10 [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692248_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00784866.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at 10:30 [NEW]</title>
+		<desc lang="en">Local News, Weather and Expanded Sports coverage.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p18137173_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH03475352.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Last Call</title>
+		<desc lang="en">Panelists break down the topics that have viewers talking.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p27072718_b_v13_ab.jpg?w=360" />
+		<episode-num system="dd_progid">SH05080164.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Ladies on Late Night</title>
+		<desc lang="en">A group of women reunite to bring hot topics, late-night laughs and more.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p32146582_b_v13_aa.jpg?w=360" />
+		<episode-num system="dd_progid">SH06252998.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">TMZ [NEW]</title>
+		<desc lang="en">TMZ TV tracks down today's hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.</desc>
+		<date>20261203</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p33903477_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S20E75</episode-num>
+		<episode-num system="dd_progid">EP00952828.6030</episode-num>
+		<episode-num system="xmltv_ns">19.74.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Extra [NEW]</title>
+		<desc lang="en">Inside the entertainment newsgathering process, as reporters coast-to-coast break headlines, advance the stories of the day and sit down with celebrities.</desc>
+		<date>20261203</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p184109_b_v13_ab.jpg?w=360" />
+		<episode-num system="common">S33E81</episode-num>
+		<episode-num system="dd_progid">EP05989795.0399</episode-num>
+		<episode-num system="xmltv_ns">32.80.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Chicago P.D.</title>
+		<sub-title lang="en">Burnside</sub-title>
+		<desc lang="en">As the team works to solve a deadly shooting in Burnside, Atwater realizes he has a very personal connection to the case.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p20777672_e_v10_aa.jpg?w=360" />
+		<episode-num system="common">S09E05</episode-num>
+		<episode-num system="dd_progid">EP01738703.0179</episode-num>
+		<episode-num system="xmltv_ns">8.4.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203090000 +0000" stop="20261203093000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203093000 +0000" stop="20261203100000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Paid Programming</title>
+		<desc lang="en">Paid programming.</desc>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p459763_b_v13_ba.jpg?w=360" />
+		<episode-num system="dd_progid">SH00000001.0000</episode-num>
+		<previously-shown />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 4:00AM [NEW]</title>
+		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p11535681_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH02132854.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 4:30AM [NEW]</title>
+		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">30</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p8078912_b_v10_ad.jpg?w=360" />
+		<episode-num system="dd_progid">SH01253436.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 5AM [NEW]</title>
+		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p706494_b_v13_ae.jpg?w=360" />
+		<episode-num system="dd_progid">SH00912848.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 6:00AM [NEW]</title>
+		<desc lang="en">Local News, Weather and Traffic from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p706495_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH00196690.0000</episode-num>
+		<new />
+	</programme>
+	<programme start="20261203130000 +0000" stop="20261203150000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 7AM [NEW]</title>
+		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">120</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p706499_b_v13_ad.jpg?w=360" />
+		<episode-num system="dd_progid">SH00912850.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Good Day at 9AM [NEW]</title>
+		<desc lang="en">The only Local News, Weather and Traffic all morning long from KDFW Dallas-Fort Worth.</desc>
+		<date>20261201</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p9715191_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH01682092.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203160000 +0000" stop="20261203170000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">The Ten</title>
+		<desc lang="en">Hanna Battah and Steve Noviello host an unpredictable hour focusing on everything good going on in North Texas.</desc>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p28311167_b_v13_ac.jpg?w=360" />
+		<episode-num system="dd_progid">SH05293081.0000</episode-num>
+		<previously-shown />
+	</programme>
+	<programme start="20261203170000 +0000" stop="20261203180000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Live with Kelly and Mark [NEW]</title>
+		<sub-title lang="en">Gift Bargains Week</sub-title>
+		<desc lang="en">Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform's "That Thrifting Show").</desc>
+		<date>20261203</date>
+		<category lang="en">Talk</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p24324378_b_v13_ab.jpg?w=360" />
+		<episode-num system="common">S05E62</episode-num>
+		<episode-num system="dd_progid">EP04681361.0949</episode-num>
+		<episode-num system="xmltv_ns">4.61.</episode-num>
+		<audio>
+			<stereo>stereo</stereo>
+		</audio>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203180000 +0000" stop="20261203190000 +0000" channel="Fox.us@KCPQ">
+		<title lang="en">Fox 4 News at Noon [NEW]</title>
+		<desc lang="en">Local News, Weather from KDFW Dallas-Fort Worth.</desc>
+		<date>20261130</date>
+		<category lang="en">News</category>
+		<category lang="en">Series</category>
+		<length units="minutes">60</length>
+		<icon src="https://zpmc.tmsimg.com/assets/p692253_b_v13_ad.jpg?w=360" />
+		<episode-num system="dd_progid">SH00329586.0000</episode-num>
+		<new />
+		<subtitles type="teletext" />
+	</programme>
+	<programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="Fox.us@KCPQ">
 		<title lang="en">Dallas News Live</title>
 		<desc lang="en">Non-stop news from Dallas-Fort Worth and around the country from the FOX 4 team.</desc>
 		<category lang="en">News</category>
